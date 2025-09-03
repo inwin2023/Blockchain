@@ -1,0 +1,4 @@
+Risk ID,Title,Likelihood,Impact,Controls,Evidence
+BR-01,Validator key compromise,Medium,High,"M-of-N, HSM/MPC, monitoring","Runbooks, alerts"
+BR-02,Message verification bug,Low,Critical,"Formal verification, audits, bug bounty","Audit reports, test cases"
+BR-03,Economic griefing/DoS,Medium,Medium,"Rate limits, circuit timeouts",Observability dashboards

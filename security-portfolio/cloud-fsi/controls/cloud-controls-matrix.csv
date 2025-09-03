@@ -1,0 +1,5 @@
+Control ID,Domain,Regulatory Ref,Cloud Mapping (AWS/Azure/GCP),Implemented,Evidence
+CLD-01,IAM,DORA A.5,AWS: IAM/SCP; Azure: PIM; GCP: IAM Cond. Policies,No,Policies/Diagrams
+CLD-02,Key Mgmt,MiCA Sec.,AWS KMS/HSM; Azure Key Vault; GCP KMS/HSM,No,KMS config
+CLD-03,Logging,PCI DSS 10,AWS CloudTrail; Azure Monitor; GCP Audit Logs,No,Log retention settings
+CLD-04,Network Segmentation,FATF TR,AWS NACL/Security Groups; Azure NSG; GCP Firewall,No,Network diagrams

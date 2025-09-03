@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "LeastPrivilegeSample",
+      "Effect": "Allow",
+      "Action": ["kms:Encrypt","kms:Decrypt","kms:GenerateDataKey"],
+      "Resource": "arn:aws:kms:region:account:key/<key-id>",
+      "Condition": {
+        "StringEquals": { "aws:RequestedRegion": "eu-central-1" }
+      }
+    }
+  ]
+}

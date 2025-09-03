@@ -1,0 +1,29 @@
+# General
+.DS_Store
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+
+# Node / JS
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Solidity / Foundry
+lib/
+out/
+cache/
+broadcast/
+
+# Diagrams / artifacts
+*.drawio.bkp
+*.drawio~
